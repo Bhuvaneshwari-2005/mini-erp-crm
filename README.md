@@ -10,10 +10,10 @@ A production-grade, full-stack ERP and CRM operations portal designed for wholes
 | Submission Item | Details / Location |
 | :--- | :--- |
 | **Project Name** | Mini ERP + CRM Operations Portal |
-| **Unified Portal URL** | **`http://localhost:5000`** *(Single-Container Combined SPA & REST API)* |
-| **Backend REST API** | `http://localhost:5000` / Health Check: `http://localhost:5000/api-status` |
+| **Unified Live Portal URL** | **[`https://mini-erp-crm-portal-bdk1.onrender.com`](https://mini-erp-crm-portal-bdk1.onrender.com)** *(Live Render Deployment)* |
+| **Backend REST API** | `https://mini-erp-crm-portal-bdk1.onrender.com` / Health Check: `https://mini-erp-crm-portal-bdk1.onrender.com/api-status` |
 | **Prisma SQL Schema** | [`backend/prisma/schema.prisma`](file:///c:/Users/vishnu/OneDrive/Desktop/mini%20-%20erp/backend/prisma/schema.prisma) *(PostgreSQL ORM)* |
-| **Render 1-Click Blueprint** | [`render.yaml`](file:///c:/Users/vishnu/OneDrive/Desktop/mini%20-%20erp/render.yaml) *(Web Service + PostgreSQL DB)* |
+| **Render Live Deployment** | [`render.yaml`](file:///c:/Users/vishnu/OneDrive/Desktop/mini%20-%20erp/render.yaml) *(PostgreSQL DB + Web Service)* |
 | **Postman Collection** | [`postman/Mini_ERP_CRM.postman_collection.json`](file:///c:/Users/vishnu/OneDrive/Desktop/mini%20-%20erp/postman/Mini_ERP_CRM.postman_collection.json) |
 | **Technical Documentation** | [`DOCUMENTATION.md`](file:///c:/Users/vishnu/OneDrive/Desktop/mini%20-%20erp/DOCUMENTATION.md) |
 | **Automated Test Suite** | `npm test` in `backend/` (**8/8 Tests Passed - 100% Success**) |
