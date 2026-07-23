@@ -1,0 +1,14 @@
+{
+  "name": "mini-erp-crm-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "npm --prefix backend install --include=dev && npm --prefix frontend install --include=dev",
+    "build": "npm run install-all && npm --prefix backend run prisma:generate && npm --prefix frontend run build && npm --prefix backend run build",
+    "dev": "npx concurrently -k \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

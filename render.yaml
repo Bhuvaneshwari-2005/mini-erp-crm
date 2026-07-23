@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: mini-erp-crm-portal
+    env: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: mini-erp-db
+          property: connectionString
+
+databases:
+  - name: mini-erp-db
+    plan: free
+    databaseName: minierpdb
+    user: minierpuser
