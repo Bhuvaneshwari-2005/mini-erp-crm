@@ -1,0 +1,76 @@
+// Prisma Schema for Mini ERP + CRM Database
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  name         String
+  username     String   @unique
+  passwordHash String
+  role         String
+  createdAt    DateTime @default(now())
+}
+
+model Customer {
+  id           String   @id @default(uuid())
+  name         String
+  mobile       String
+  email        String
+  businessName String
+  gstNumber    String?
+  customerType String
+  address      String
+  status       String
+  followUpDate String
+  notes        String
+  createdAt    DateTime @default(now())
+}
+
+model Product {
+  id            String   @id @default(uuid())
+  name          String
+  sku           String   @unique
+  category      String
+  unitPrice     Float
+  currentStock  Int
+  minStockAlert Int
+  location      String
+  createdAt     DateTime @default(now())
+}
+
+model StockMovement {
+  id              String   @id @default(uuid())
+  productId       String
+  productName     String
+  quantityChanged Int
+  movementType    String
+  reason          String
+  createdBy       String
+  createdAt       DateTime @default(now())
+}
+
+model SalesChallan {
+  id            String   @id @default(uuid())
+  challanNumber String   @unique
+  customerId    String
+  customerName  String
+  totalQuantity Int
+  status        String
+  createdBy     String
+  createdAt     DateTime @default(now())
+}
+
+model AuditLog {
+  id          String   @id @default(uuid())
+  action      String
+  performedBy String
+  userRole    String
+  details     String
+  timestamp   DateTime @default(now())
+}
